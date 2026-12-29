@@ -15,7 +15,7 @@ public class Test implements CommandLineRunner {
 
     @Override
     public void run(String... args) throws Exception {
-        System.out.println("=== Starting Transaction Test ===");
+      
 
         try {
             transactionService.deposit("ACC100001", BigDecimal.valueOf(2000.0),"Depositing the money");
